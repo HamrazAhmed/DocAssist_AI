@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document Body Shadow -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M34,29 L63,29 L75,41 L75,82 C75,84.2 73.2,86 71,86 L35,86 C32.8,86 31,84.2 31,82 L31,32 C31,29.8 32.8,28 35,28 Z" />
+
+    <!-- Document Main Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,27 L62,27 L74,39 L74,80 C74,82.2 72.2,84 70,84 L34,84 C31.8,84 30,82.2 30,80 L30,31 C30,28.8 31.8,27 34,27 Z" />
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M62,27 L62,39 L74,39 Z" />
+
+    <!-- Document Text Lines -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M38,44 L58,44 C59.1,44 60,43.1 60,42 C60,40.9 59.1,40 58,40 L38,40 C36.9,40 36,40.9 36,42 C36,43.1 36.9,44 38,44 Z" />
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M38,53 L66,53 C67.1,53 68,52.1 68,51 C68,49.9 67.1,49 66,49 L38,49 C36.9,49 36,49.9 36,51 C36,52.1 36.9,53 38,53 Z" />
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M38,62 L66,62 C67.1,62 68,61.1 68,60 C68,58.9 67.1,58 66,58 L38,58 C36.9,58 36,58.9 36,60 C36,61.1 36.9,62 38,62 Z" />
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M38,71 L54,71 C55.1,71 56,70.1 56,69 C56,67.9 55.1,67 54,67 L38,67 C36.9,67 36,67.9 36,69 C36,70.1 36.9,71 38,71 Z" />
+
+    <!-- AI Sparkle 4-point Star (Large) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M76,20 C76,24.5 79.5,28 84,28 C79.5,28 76,31.5 76,36 C76,31.5 72.5,28 68,28 C72.5,28 76,24.5 76,20 Z" />
+
+    <!-- AI Sparkle 4-point Star (Small) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M24,38 C24,40.5 25.5,42 27,42 C25.5,42 24,43.5 24,46 C24,43.5 22.5,42 21,42 C22.5,42 24,40.5 24,38 Z" />
+
+    <!-- Security Vault Lock / Shield badge on bottom right -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M64,68 C64,66 76,62 76,62 C76,62 88,66 88,68 C88,77 82,84 76,87 C70,84 64,77 64,68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73.5,74.5 L70.5,71.5 L69,73 L73.5,77.5 L81,70 L79.5,68.5 Z" />
+</vector>
